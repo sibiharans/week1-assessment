@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+﻿#!/usr/bin/env python
 # coding: utf-8
 
 # # Week 1 Employee Analysis
@@ -9,7 +9,7 @@
 
 
 import pandas as pd
-emp = pd.read_csv("../data/employees.csv")
+emp = pd.read_csv("data/employees.csv")
 emp.head()
 
 
@@ -28,7 +28,6 @@ emp.info()
 # In[4]:
 
 
-get_ipython().run_line_magic('timeit', '-n 1 -r 1 emp.groupby("department")["salary"].mean()')
 emp.groupby("department")["salary"].agg(["count", "mean", "max"])
 
 
